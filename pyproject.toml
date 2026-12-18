@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bom-change-review"
+version = "0.1.0"
+description = "Compare electronics BOM CSV exports by designator and review part changes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Yinwent" }]
+keywords = ["electronics", "bom", "csv", "hardware", "change-review"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business",
+]
+
+[project.scripts]
+bom-review = "bom_change_review.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
